@@ -1,0 +1,26 @@
+[
+  {
+    "id": "review-1",
+    "initials": "A.M.",
+    "authorLabel": "Sample Reviewer 01",
+    "product": "Neem Herbal Soap",
+    "rating": 5,
+    "quote": "A gentle, earthy lather that feels refreshing after a long day without leaving skin feeling tight. The subtle botanical scent is calming."
+  },
+  {
+    "id": "review-2",
+    "initials": "R.K.",
+    "authorLabel": "Sample Reviewer 02",
+    "product": "Herbal Hair Oil",
+    "rating": 5,
+    "quote": "Lightweight enough for twice-weekly massages and washes out cleanly. Ordering directly over WhatsApp was effortless and quick."
+  },
+  {
+    "id": "review-3",
+    "initials": "S.P.",
+    "authorLabel": "Sample Reviewer 03",
+    "product": "Aloe Vera Face Cream",
+    "rating": 5,
+    "quote": "Smooth, comforting texture that settles in quietly before morning sunscreen. Feels like an elevated everyday staple."
+  }
+]

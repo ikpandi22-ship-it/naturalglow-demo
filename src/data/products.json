@@ -1,0 +1,138 @@
+[
+  {
+    "id": "neem-herbal-soap",
+    "name": "Neem Herbal Soap",
+    "category": "herbal-soaps",
+    "categoryLabel": "Herbal Soaps",
+    "price": 149,
+    "rating": 4.9,
+    "size": "100 g",
+    "featuredOrder": 1,
+    "shortDescription": "A refreshing everyday cleansing bar blended with neem leaf extract and gentle plant oils for a clean, balanced feel.",
+    "keyIngredients": ["Neem Leaf Extract", "Cold-Pressed Coconut Oil", "Vegetable Glycerin", "Basil Essential Oil"],
+    "howToUse": "Work into a soft lather between damp hands, massage gently over skin, and rinse clean with lukewarm water.",
+    "images": [
+      "https://images.unsplash.com/photo-1546552768-9e3a94b38a59?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "aloe-vera-soap",
+    "name": "Aloe Vera Soap",
+    "category": "herbal-soaps",
+    "categoryLabel": "Herbal Soaps",
+    "price": 129,
+    "rating": 4.8,
+    "size": "100 g",
+    "featuredOrder": 2,
+    "shortDescription": "A creamy, mild bathing bar crafted with soothing aloe vera juice and botanical emollients for soft daily cleansing.",
+    "keyIngredients": ["Aloe Vera Juice", "Olive Fruit Oil", "Shea Butter", "Chamomile Hydrosol"],
+    "howToUse": "Glide gently over wet skin to build a cushiony lather, then rinse thoroughly and pat dry with a soft towel.",
+    "images": [
+      "https://images.unsplash.com/photo-1739984730991-3a592bc6f12d?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "rose-handmade-soap",
+    "name": "Rose Handmade Soap",
+    "category": "herbal-soaps",
+    "categoryLabel": "Herbal Soaps",
+    "price": 159,
+    "rating": 4.9,
+    "size": "100 g",
+    "featuredOrder": 3,
+    "shortDescription": "A fragrant botanical bar infused with rosewater and sweet almond oil for a calm, comforting bath experience.",
+    "keyIngredients": ["Damask Rosewater", "Sweet Almond Oil", "Rose Petal Powder", "Cocoa Butter"],
+    "howToUse": "Lather gently on damp skin during your morning or evening shower and rinse well with fresh water.",
+    "images": [
+      "https://images.unsplash.com/photo-1781080922537-7d5338f96e95?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1612185290152-5c5862fcc167?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "herbal-hair-oil",
+    "name": "Herbal Hair Oil",
+    "category": "hair-care",
+    "categoryLabel": "Hair Care",
+    "price": 249,
+    "rating": 4.9,
+    "size": "150 ml",
+    "featuredOrder": 4,
+    "shortDescription": "A warm, traditional oil infusion of amla, hibiscus, and virgin coconut oil designed for nourishing scalp massages.",
+    "keyIngredients": ["Cold-Pressed Coconut Oil", "Amla Extract", "Bhringraj Leaf", "Sesame Seed Oil"],
+    "howToUse": "Warm a small amount between your palms, massage slowly into the scalp and lengths, and leave on for at least an hour before washing.",
+    "images": [
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "natural-shampoo",
+    "name": "Natural Shampoo",
+    "category": "hair-care",
+    "categoryLabel": "Hair Care",
+    "price": 199,
+    "rating": 4.7,
+    "size": "200 ml",
+    "featuredOrder": 5,
+    "shortDescription": "A gentle plant-derived hair cleanser enriched with shikakai and hibiscus extracts for soft, manageable everyday hair.",
+    "keyIngredients": ["Shikakai Pod Extract", "Hibiscus Flower", "Aloe Leaf Juice", "Pro-Vitamin B5"],
+    "howToUse": "Apply to thoroughly wet hair, massage softly into the scalp until lightly lathered, and rinse clean.",
+    "images": [
+      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1526947425960-945c6e72858f?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "aloe-vera-face-cream",
+    "name": "Aloe Vera Face Cream",
+    "category": "skin-care",
+    "categoryLabel": "Skin Care",
+    "price": 299,
+    "rating": 4.9,
+    "size": "50 g",
+    "featuredOrder": 6,
+    "shortDescription": "A cushiony yet breathable daily moisturizer pairing fresh aloe vera with jojoba oil for soft, comfortable hydration.",
+    "keyIngredients": ["Aloe Barbadensis Gel", "Jojoba Seed Oil", "Rosewater", "Plant Squalane"],
+    "howToUse": "Dab a pea-sized amount onto freshly cleansed skin morning and evening, pressing gently in upward strokes.",
+    "images": [
+      "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "herbal-face-wash",
+    "name": "Herbal Face Wash",
+    "category": "skin-care",
+    "categoryLabel": "Skin Care",
+    "price": 179,
+    "rating": 4.8,
+    "size": "100 ml",
+    "featuredOrder": 7,
+    "shortDescription": "A soft-gel daily facial cleanser with tulsi, cucumber, and neem notes that removes everyday buildup without harshness.",
+    "keyIngredients": ["Tulsi Leaf Extract", "Cucumber Hydrosol", "Neem Distillate", "Plant Glycerin"],
+    "howToUse": "Massage a small drop onto damp face in circular motions for thirty seconds, then rinse with cool water.",
+    "images": [
+      "https://images.unsplash.com/photo-1580870069867-74c57ee1bb07?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800&q=80&auto=format"
+    ]
+  },
+  {
+    "id": "turmeric-face-pack",
+    "name": "Turmeric Face Pack",
+    "category": "natural-wellness",
+    "categoryLabel": "Natural Wellness",
+    "price": 199,
+    "rating": 4.8,
+    "size": "75 g",
+    "featuredOrder": 8,
+    "shortDescription": "A silky mineral-clay and wild turmeric ritual mask inspired by classic botanical ubtan traditions for weekly glow.",
+    "keyIngredients": ["Wild Kasturi Turmeric", "Kaolin Clay", "Sandalwood Powder", "Rosewater"],
+    "howToUse": "Smooth an even layer over damp skin once or twice weekly, wait 10 minutes before drying completely, and rinse gently.",
+    "images": [
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80&auto=format",
+      "https://images.unsplash.com/photo-1666818398897-381dd5eb9139?w=800&q=80&auto=format"
+    ]
+  }
+]

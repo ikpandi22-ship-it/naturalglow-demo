@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-products",
+    "question": "What kind of products are included in this collection?",
+    "answer": "This sample storefront showcases everyday personal care essentials—handmade-style herbal soaps, hair oil, gentle shampoo, facial cream, cleanser, and a traditional clay mask."
+  },
+  {
+    "id": "faq-ingredients",
+    "question": "How are the ingredients chosen?",
+    "answer": "The sample catalog highlights familiar botanicals such as neem, aloe vera, turmeric, rose, coconut, and amla—traditionally used in everyday cleansing and nourishment routines."
+  },
+  {
+    "id": "faq-ordering",
+    "question": "How does WhatsApp ordering work?",
+    "answer": "Simply add your chosen items to the bag, open the bag drawer, and tap 'Order on WhatsApp'. Your itemised order summary opens directly in WhatsApp so you can add your name and address."
+  },
+  {
+    "id": "faq-delivery",
+    "question": "How are delivery timelines shared?",
+    "answer": "In a live store built on this template, dispatch and estimated delivery timelines are confirmed directly with the customer on WhatsApp based on their pin code."
+  },
+  {
+    "id": "faq-payment",
+    "question": "What payment methods can be supported?",
+    "answer": "Businesses using this storefront commonly accept UPI, bank transfer, payment links shared via WhatsApp, or cash on delivery depending on their preference."
+  },
+  {
+    "id": "faq-returns",
+    "question": "What is the sample return and replacement policy?",
+    "answer": "For demo purposes, this represents a standard storefront policy: unopened items or transit-damaged parcels can be raised via WhatsApp support within a few days of delivery."
+  }
+]

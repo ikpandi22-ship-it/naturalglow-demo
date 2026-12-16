@@ -1,0 +1,26 @@
+[
+  {
+    "id": "herbal-soaps",
+    "name": "Herbal Soaps",
+    "tagline": "Gentle cold-process inspired cleansing bars",
+    "image": "https://images.unsplash.com/photo-1781080922537-7d5338f96e95?w=800&q=80&auto=format"
+  },
+  {
+    "id": "hair-care",
+    "name": "Hair Care",
+    "tagline": "Botanical oils and mild everyday washes",
+    "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80&auto=format"
+  },
+  {
+    "id": "skin-care",
+    "name": "Skin Care",
+    "tagline": "Lightweight daily hydration and facial care",
+    "image": "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=800&q=80&auto=format"
+  },
+  {
+    "id": "natural-wellness",
+    "name": "Natural Wellness",
+    "tagline": "Earthy clay packs and weekly self-care",
+    "image": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800&q=80&auto=format"
+  }
+]

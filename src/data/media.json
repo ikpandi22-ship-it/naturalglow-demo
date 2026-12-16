@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "mainImage": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=1000&q=80&auto=format",
+    "mainAlt": "Amber botanical hair and skincare bottle bathed in warm sunlit leaf shadows"
+  },
+  "about": {
+    "primaryImage": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900&q=80&auto=format",
+    "primaryAlt": "Natural botanical bottles, jars, river pebbles, and eucalyptus leaves arranged on linen",
+    "secondaryImage": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700&q=80&auto=format",
+    "secondaryAlt": "Hands pouring a drop of golden herbal oil in soft natural morning light"
+  },
+  "instagramGallery": [
+    {
+      "id": "ig-1",
+      "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600&q=80&auto=format",
+      "alt": "Sunlit amber glass herbal oil bottle on stone pedestal",
+      "likes": 142,
+      "comments": 12
+    },
+    {
+      "id": "ig-2",
+      "image": "https://images.unsplash.com/photo-1781080922537-7d5338f96e95?w=600&q=80&auto=format",
+      "alt": "Handmade botanical soap bars stacked in soft natural hues",
+      "likes": 198,
+      "comments": 18
+    },
+    {
+      "id": "ig-3",
+      "image": "https://images.unsplash.com/photo-1599305090598-fe179d501227?w=600&q=80&auto=format",
+      "alt": "Frosted glass moisturizer jar resting on warm sandstone",
+      "likes": 164,
+      "comments": 9
+    },
+    {
+      "id": "ig-4",
+      "image": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&q=80&auto=format",
+      "alt": "Serene spa bath space with botanical palm fronds",
+      "likes": 221,
+      "comments": 24
+    },
+    {
+      "id": "ig-5",
+      "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80&auto=format",
+      "alt": "Minimalist cleanser bottle beside rolled organic cotton towel and blooms",
+      "likes": 175,
+      "comments": 14
+    },
+    {
+      "id": "ig-6",
+      "image": "https://images.unsplash.com/photo-1612185290152-5c5862fcc167?w=600&q=80&auto=format",
+      "alt": "Fresh crimson rose petals arranged in a ceramic bowl",
+      "likes": 209,
+      "comments": 19
+    }
+  ]
+}

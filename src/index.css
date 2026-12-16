@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default CSS variables matching src/config/theme.js (hydrated at runtime) */
+:root {
+  --color-cream: 247 243 234;
+  --color-warm-white: 255 253 248;
+  --color-sage: 168 184 154;
+  --color-soft-sage: 227 234 219;
+  --color-forest: 47 74 58;
+  --color-deep-forest: 30 51 40;
+  --color-gold: 184 155 94;
+  --color-muted-ink: 77 95 83;
+  --color-hairline: 228 221 208;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--color-cream));
+    color: rgb(var(--color-deep-forest));
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: rgb(var(--color-cream));
+    color: rgb(var(--color-deep-forest));
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  /* Offset anchor targets for sticky navbar */
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+
+  /* Accessible visible focus rings */
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-forest));
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-editorial {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .hairline-border {
+    border: 1px solid rgb(var(--color-hairline));
+  }
+
+  /* Subtle botanical sage-to-cream tint */
+  .bg-botanical-tint {
+    background: linear-gradient(
+      180deg,
+      rgb(var(--color-soft-sage) / 0.42) 0%,
+      rgb(var(--color-cream) / 0.95) 100%
+    );
+  }
+
+  /* Hide scrollbars cleanly for horizontal scroll strips */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
